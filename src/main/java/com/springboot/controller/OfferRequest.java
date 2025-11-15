@@ -9,9 +9,9 @@ import java.util.List;
 @AllArgsConstructor
 @NoArgsConstructor
 public class OfferRequest {
-    private int restaurant_id;
-    private String offer_type;
-    private int offer_value;
+    private int restaurantId;
+    private String offerType;
+    private int offerValue;
 
-    private List<String> customer_segment;
+    private List<String> customerSegment;
 }
